@@ -1,0 +1,87 @@
+/* Calendario */
+.calendario {
+    background: var(--card-bg);
+    border-radius: 12px;
+    overflow-x: auto;
+}
+.calendario-dias-nombres, .calendario-dias {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+}
+.calendario-dias-nombres div {
+    text-align: center;
+    font-weight: bold;
+    padding: 10px;
+    background: var(--table-header-bg);
+}
+.calendario-dia {
+    min-height: 100px;
+    border: 1px solid var(--border-color);
+    padding: 5px;
+    position: relative;
+}
+.calendario-dia.vacio {
+    background: var(--bg-color);
+}
+.dia-numero {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.dia-rojo { background-color: rgba(231, 76, 60, 0.1); }
+.dia-verde { background-color: rgba(46, 204, 113, 0.1); }
+.dia-gris { background-color: rgba(149, 165, 166, 0.1); }
+.hoy { outline: 3px solid var(--primary-color); }
+.evento {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.7rem;
+    padding: 4px 6px;
+    border-radius: 8px;
+    margin-top: 4px;
+    color: white;
+    font-weight: 500;
+    word-break: break-word;
+    cursor: help;
+}
+
+.evento.ingreso-verde {
+    background-color: #27ae60;
+}
+
+.evento.ingreso-naranja {
+    background-color: #f39c12;
+}
+
+.evento.ingreso-gris {
+    background-color: #7f8c8d;
+}
+
+.evento.servicio-rojo {
+    background-color: #e74c3c;
+}
+
+.evento.servicio-gris {
+    background-color: #95a5a6;
+}
+
+.evento.prestamo-rojo {
+    background-color: #8e44ad;
+}
+
+.evento.hipoteca-rojo {
+    background-color: #d35400;
+}
+
+.evento.tarjeta-rojo {
+    background-color: #e67e22;
+}
+.pagar-chico {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 2px 5px;
+    font-size: 0.65rem;
+    cursor: pointer;
+}

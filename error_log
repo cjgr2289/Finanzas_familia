@@ -1,0 +1,230 @@
+[18-May-2026 14:02:55 UTC] PHP Warning:  Undefined array key "monto" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 232
+[18-May-2026 14:02:55 UTC] PHP Warning:  Undefined array key "fecha_vencimiento" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 232
+[18-May-2026 14:02:55 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[18-May-2026 14:02:55 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[18-May-2026 14:02:55 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[18-May-2026 14:02:55 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 542
+[18-May-2026 14:02:55 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 550
+[18-May-2026 14:03:06 UTC] PHP Warning:  Undefined array key "monto" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 232
+[18-May-2026 14:03:06 UTC] PHP Warning:  Undefined array key "fecha_vencimiento" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 232
+[18-May-2026 14:03:06 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[18-May-2026 14:03:06 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[18-May-2026 14:03:06 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[18-May-2026 14:03:06 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 542
+[18-May-2026 14:03:06 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 550
+[05-Jun-2026 01:23:04 UTC] PHP Warning:  Undefined array key "fecha_vencimiento" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 162
+[05-Jun-2026 01:23:04 UTC] PHP Warning:  Undefined array key "monto" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 166
+[05-Jun-2026 01:23:04 UTC] PHP Warning:  Undefined array key "id" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 169
+[05-Jun-2026 01:23:04 UTC] PHP Warning:  Undefined array key "fecha_vencimiento" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 162
+[05-Jun-2026 01:23:04 UTC] PHP Warning:  Undefined array key "monto" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 166
+[05-Jun-2026 01:23:04 UTC] PHP Warning:  Undefined array key "id" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 169
+[05-Jun-2026 01:23:24 UTC] PHP Warning:  Undefined array key "fecha_vencimiento" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 162
+[05-Jun-2026 01:23:24 UTC] PHP Warning:  Undefined array key "monto" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 166
+[05-Jun-2026 01:23:24 UTC] PHP Warning:  Undefined array key "id" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 169
+[05-Jun-2026 01:23:24 UTC] PHP Warning:  Undefined array key "fecha_vencimiento" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 162
+[05-Jun-2026 01:23:24 UTC] PHP Warning:  Undefined array key "monto" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 166
+[05-Jun-2026 01:23:24 UTC] PHP Warning:  Undefined array key "id" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 169
+[02-Jul-2026 22:59:58 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[02-Jul-2026 22:59:58 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[02-Jul-2026 22:59:58 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[02-Jul-2026 22:59:58 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[02-Jul-2026 22:59:58 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 22:59:58 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 22:59:58 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 22:59:58 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 22:59:58 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 22:59:58 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 22:59:58 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 22:59:58 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 22:59:58 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 57
+[02-Jul-2026 22:59:58 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 58
+[02-Jul-2026 22:59:58 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 57
+[02-Jul-2026 22:59:58 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 58
+[02-Jul-2026 22:59:58 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 22:59:58 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 22:59:58 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 22:59:58 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 22:59:58 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 88
+[02-Jul-2026 22:59:58 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 22:59:58 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 88
+[02-Jul-2026 22:59:58 UTC] PHP Warning:  Undefined array key "fecha_vencimiento" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 162
+[02-Jul-2026 22:59:58 UTC] PHP Warning:  Undefined array key "monto" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 166
+[02-Jul-2026 22:59:58 UTC] PHP Warning:  Undefined array key "id" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 169
+[02-Jul-2026 22:59:58 UTC] PHP Warning:  Undefined array key "fecha_vencimiento" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 162
+[02-Jul-2026 22:59:58 UTC] PHP Warning:  Undefined array key "monto" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 166
+[02-Jul-2026 22:59:58 UTC] PHP Warning:  Undefined array key "id" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 169
+[02-Jul-2026 22:59:58 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 542
+[02-Jul-2026 22:59:58 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 550
+[02-Jul-2026 22:59:58 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 542
+[02-Jul-2026 22:59:58 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 550
+[02-Jul-2026 23:05:35 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[02-Jul-2026 23:05:35 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[02-Jul-2026 23:05:35 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[02-Jul-2026 23:05:35 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[02-Jul-2026 23:05:35 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:05:35 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:05:35 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:05:35 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:05:35 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:05:35 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:05:35 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:05:35 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:05:35 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 57
+[02-Jul-2026 23:05:35 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 58
+[02-Jul-2026 23:05:35 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 57
+[02-Jul-2026 23:05:35 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 58
+[02-Jul-2026 23:05:35 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 23:05:35 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 23:05:35 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 23:05:35 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 23:05:35 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 88
+[02-Jul-2026 23:05:35 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 23:05:35 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 88
+[02-Jul-2026 23:05:35 UTC] PHP Warning:  Undefined array key "fecha_vencimiento" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 162
+[02-Jul-2026 23:05:35 UTC] PHP Warning:  Undefined array key "monto" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 166
+[02-Jul-2026 23:05:35 UTC] PHP Warning:  Undefined array key "id" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 169
+[02-Jul-2026 23:05:35 UTC] PHP Warning:  Undefined array key "fecha_vencimiento" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 162
+[02-Jul-2026 23:05:35 UTC] PHP Warning:  Undefined array key "monto" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 166
+[02-Jul-2026 23:05:35 UTC] PHP Warning:  Undefined array key "id" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 169
+[02-Jul-2026 23:05:35 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 542
+[02-Jul-2026 23:05:35 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 550
+[02-Jul-2026 23:05:35 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 542
+[02-Jul-2026 23:05:35 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 550
+[02-Jul-2026 23:09:47 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[02-Jul-2026 23:09:47 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[02-Jul-2026 23:09:47 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[02-Jul-2026 23:09:47 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[02-Jul-2026 23:09:47 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:09:47 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:09:47 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:09:47 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:09:47 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:09:47 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:09:47 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:09:47 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:09:47 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 57
+[02-Jul-2026 23:09:47 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 58
+[02-Jul-2026 23:09:47 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 57
+[02-Jul-2026 23:09:47 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 58
+[02-Jul-2026 23:09:47 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 23:09:47 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 23:09:47 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 23:09:47 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 23:09:47 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 88
+[02-Jul-2026 23:09:47 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 23:09:47 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 88
+[02-Jul-2026 23:09:47 UTC] PHP Warning:  Undefined array key "fecha_vencimiento" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 162
+[02-Jul-2026 23:09:47 UTC] PHP Warning:  Undefined array key "monto" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 166
+[02-Jul-2026 23:09:47 UTC] PHP Warning:  Undefined array key "id" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 169
+[02-Jul-2026 23:09:47 UTC] PHP Warning:  Undefined array key "fecha_vencimiento" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 162
+[02-Jul-2026 23:09:47 UTC] PHP Warning:  Undefined array key "monto" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 166
+[02-Jul-2026 23:09:47 UTC] PHP Warning:  Undefined array key "id" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 169
+[02-Jul-2026 23:09:47 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 542
+[02-Jul-2026 23:09:47 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 550
+[02-Jul-2026 23:09:47 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 542
+[02-Jul-2026 23:09:47 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 550
+[02-Jul-2026 23:21:06 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[02-Jul-2026 23:21:06 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[02-Jul-2026 23:21:06 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[02-Jul-2026 23:21:06 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[02-Jul-2026 23:21:06 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:21:06 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:21:06 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:21:06 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:21:06 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:21:06 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:21:06 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:21:06 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:21:06 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 57
+[02-Jul-2026 23:21:06 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 58
+[02-Jul-2026 23:21:06 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 57
+[02-Jul-2026 23:21:06 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 58
+[02-Jul-2026 23:21:06 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 23:21:06 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 23:21:06 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 23:21:06 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 23:21:06 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 88
+[02-Jul-2026 23:21:06 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 23:21:06 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 88
+[02-Jul-2026 23:21:06 UTC] PHP Warning:  Undefined array key "fecha_vencimiento" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 162
+[02-Jul-2026 23:21:06 UTC] PHP Warning:  Undefined array key "monto" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 166
+[02-Jul-2026 23:21:06 UTC] PHP Warning:  Undefined array key "id" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 169
+[02-Jul-2026 23:21:06 UTC] PHP Warning:  Undefined array key "fecha_vencimiento" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 162
+[02-Jul-2026 23:21:06 UTC] PHP Warning:  Undefined array key "monto" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 166
+[02-Jul-2026 23:21:06 UTC] PHP Warning:  Undefined array key "id" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 169
+[02-Jul-2026 23:21:06 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 542
+[02-Jul-2026 23:21:06 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 550
+[02-Jul-2026 23:21:06 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 542
+[02-Jul-2026 23:21:06 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 550
+[02-Jul-2026 23:32:48 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[02-Jul-2026 23:32:48 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[02-Jul-2026 23:32:48 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[02-Jul-2026 23:32:48 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[02-Jul-2026 23:32:48 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:32:48 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:32:48 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:32:48 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:32:48 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:32:48 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:32:48 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:32:48 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[02-Jul-2026 23:32:48 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 57
+[02-Jul-2026 23:32:48 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 58
+[02-Jul-2026 23:32:48 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 57
+[02-Jul-2026 23:32:48 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 58
+[02-Jul-2026 23:32:48 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 23:32:48 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 23:32:48 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 23:32:48 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 23:32:48 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 88
+[02-Jul-2026 23:32:48 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[02-Jul-2026 23:32:48 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 88
+[02-Jul-2026 23:32:48 UTC] PHP Warning:  Undefined array key "fecha_vencimiento" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 162
+[02-Jul-2026 23:32:48 UTC] PHP Warning:  Undefined array key "monto" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 166
+[02-Jul-2026 23:32:48 UTC] PHP Warning:  Undefined array key "id" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 169
+[02-Jul-2026 23:32:48 UTC] PHP Warning:  Undefined array key "fecha_vencimiento" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 162
+[02-Jul-2026 23:32:48 UTC] PHP Warning:  Undefined array key "monto" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 166
+[02-Jul-2026 23:32:48 UTC] PHP Warning:  Undefined array key "id" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 169
+[02-Jul-2026 23:32:48 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 542
+[02-Jul-2026 23:32:48 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 550
+[02-Jul-2026 23:32:48 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 542
+[02-Jul-2026 23:32:48 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 550
+[14-Aug-2026 10:54:04 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[14-Aug-2026 10:54:04 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[14-Aug-2026 10:54:04 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[14-Aug-2026 10:54:04 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 236
+[14-Aug-2026 10:54:04 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[14-Aug-2026 10:54:04 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[14-Aug-2026 10:54:04 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[14-Aug-2026 10:54:04 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[14-Aug-2026 10:54:04 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[14-Aug-2026 10:54:04 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[14-Aug-2026 10:54:04 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[14-Aug-2026 10:54:04 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[14-Aug-2026 10:54:04 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[14-Aug-2026 10:54:04 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[14-Aug-2026 10:54:04 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[14-Aug-2026 10:54:04 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 238
+[14-Aug-2026 10:54:04 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 57
+[14-Aug-2026 10:54:04 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 58
+[14-Aug-2026 10:54:04 UTC] PHP Warning:  Undefined array key "monto_cuota" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 57
+[14-Aug-2026 10:54:04 UTC] PHP Warning:  Undefined array key "fecha_pago" in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 58
+[14-Aug-2026 10:54:04 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[14-Aug-2026 10:54:05 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[14-Aug-2026 10:54:05 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[14-Aug-2026 10:54:05 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[14-Aug-2026 10:54:05 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 88
+[14-Aug-2026 10:54:05 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[14-Aug-2026 10:54:05 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[14-Aug-2026 10:54:05 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[14-Aug-2026 10:54:05 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[14-Aug-2026 10:54:05 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 88
+[14-Aug-2026 10:54:05 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[14-Aug-2026 10:54:05 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/models/Sugerencia.php on line 89
+[14-Aug-2026 10:54:05 UTC] PHP Warning:  Undefined array key "fecha_vencimiento" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 162
+[14-Aug-2026 10:54:05 UTC] PHP Warning:  Undefined array key "monto" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 166
+[14-Aug-2026 10:54:05 UTC] PHP Warning:  Undefined array key "id" in /home/oew7qmt0wk55/public_html/project/controllers/DashboardController.php on line 169
+[14-Aug-2026 10:54:05 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 542
+[14-Aug-2026 10:54:05 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 550
+[14-Aug-2026 10:54:05 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 542
+[14-Aug-2026 10:54:05 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/oew7qmt0wk55/public_html/project/views/dashboard/index.php on line 550
